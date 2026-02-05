@@ -44,6 +44,9 @@ if [ ! -f config.json ]; then
   },
   "web": {
     "enabled": true
+  },
+  "models": {
+    "default": "google/gemini-3-pro-preview"
   }
 }
 EOF
